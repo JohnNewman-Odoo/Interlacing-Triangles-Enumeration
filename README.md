@@ -20,9 +20,9 @@ See [results/summary.csv](results/summary.csv) for selected exact results.
 
 ## Reproduction package
 
-The intended source archive is `Interlacing-Triangles-Hexagon-Submission-Revised.zip`, the revised mathematical package prepared for the Hexagon submission. Its SHA-256 is recorded in [SHA256SUMS](SHA256SUMS).
+Download [Interlacing-Triangles-Hexagon-Submission-Revised.zip](Interlacing-Triangles-Hexagon-Submission-Revised.zip), the exact revised mathematical package prepared for the Hexagon submission. Its SHA-256 is recorded in [SHA256SUMS](SHA256SUMS).
 
-Once the archive is added to this repository, extract it into a separate directory. From that directory run:
+Extract the archive into a separate directory. From that directory run:
 
 ```sh
 python3 -E -B anc/verify.py
