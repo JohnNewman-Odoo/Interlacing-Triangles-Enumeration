@@ -1,0 +1,11 @@
+quantity,n,count
+alternating_maximum_per_word,2,1
+alternating_maximum_per_word,3,8
+alternating_maximum_per_word,4,524
+alternating_maximum_per_word,5,425816
+alternating_maximum_per_word,6,6143567544
+alternating_maximum_per_word,7,2129327925003968
+alternating_maximum_per_word,8,22726530931960444539200
+alternating_maximum_per_word,9,9207265712141010314418849011840
+alternating_maximum_per_word,10,170875087553760551115151512785493469630144
+unrestricted_recomputed_total,9,208281207764672005131064950713344
